@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Be.Designs - Diseño Gráfico Freelance</title>
+    <style>
+        /* Fuentes importadas */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2e005e; /* púrpura oscuro */
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #7b3fe4;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #c1a7ff;
+            font-weight: 500;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #c1a7ff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #e1caff;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section#portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(123,63,228,0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .card-body h3 {
+            margin-bottom: 8px;
+            color: #b39ddb;
+        }
+
+        .card-body p {
+            color: #ccc;
+            font-size: 0.95rem;
+        }
+
+        section#services {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        section#services h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            color: #9c72d5;
+        }
+
+        .service-list {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service-item {
+            background-color: #2a2a2a;
+            padding: 25px 30px;
+            border-radius: 15px;
+            width: 260px;
+            box-shadow: 0 0 15px rgba(155, 89, 182, 0.7);
+            transition: background-color 0.3s ease;
+        }
+
+        .service-item:hover {
+            background-color: #4b367c;
+        }
+
+        .service-item h3 {
+            margin-bottom: 15px;
+            color: #d1b3ff;
+        }
+
+        .service-item p {
+            font-size: 1rem;
+            color: #ccc;
+        }
+
+        section#contact {
+            margin: 60px 0;
+            background-color: #2e005e;
+            padding: 40px 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        section#contact h2 {
+            color: #e6d7ff;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        section#contact p {
+            color: #cfc9e9;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+
+        section#contact a {
+            background-color: #7b3fe4;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+        }
+
+        section#contact a:hover {
+            background-color: #a87cff;
+        }
+
+        footer {
+            text-align: center;
+            color: #555;
+            font-size: 0.9rem;
+            padding: 30px 10px;
+            border-top: 1px solid #333;
+        }
+
+        @media(max-width: 600px){
+            .service-list {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 10px 5px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>be.Designs</h1>
+        <p>Diseñador Gráfico Freelance | Creador de Contenido | Asesoría Personalizada</p>
+        <nav>
+            <a href="#portfolio">Portafolio</a>
+            <a href="#services">Servicios</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="portfolio">
+            <article class="card">
+                <img src="https://via.placeholder.com/400x300?text=Diseño+1" alt="Diseño Gráfico 1" />
+                <div class="card-body">
+                    <h3>Diseño Creativo 1</h3>
+                    <p>Proyecto personalizado para redes sociales y branding.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/400x300?text=Diseño+2" alt="Diseño Gráfico 2" />
+                <div class="card-body">
+                    <h3>Diseño Creativo 2</h3>
+                    <p>Montajes gráficos profesionales para campañas online.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/400x300?text=Diseño+3" alt="Diseño Gráfico 3" />
+                <div class="card-body">
+                    <h3>Diseño Creativo 3</h3>
+                    <p>Creación de contenido visual para inspiración y promoción.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="services">
+            <h2>Servicios</h2>
+            <div class="service-list">
+                <div class="service-item">
+                    <h3>Diseño Gráfico Freelance</h3>
+                    <p>Creación de logos, banners, y diseño para redes sociales.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Creación de Contenido</h3>
+                    <p>Post, reels y arte digital personalizado para tus plataformas.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Asesoría Personalizada</h3>
+                    <p>Ayuda en diseño, tips creativos y recomendaciones a medida.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contacta conmigo</h2>
+            <p>¿Quieres diseñar algo especial? ¿Necesitas asesoría creativa? ¡Hablemos!</p>
+            <a href="mailto:contacto@bedesigns.com">Envía un correo</a>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2024 be.Designs | Todos los derechos reservados
+    </footer>
+</body>
+</html>
